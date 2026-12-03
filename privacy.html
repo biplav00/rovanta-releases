@@ -3,7 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rovanta Privacy Policy</title>
+<title>Privacy Policy · Rovanta</title>
+<meta name="description" content="How Rovanta handles personal data.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#f6f4f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0a09" media="(prefers-color-scheme: dark)">
 <style>
 @font-face { font-family: "Sora"; src: url("fonts/sora.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: "Inter"; src: url("fonts/inter.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
@@ -32,44 +37,143 @@ p, li { color: var(--text); }
 ul { padding-left: 20px; }
 li + li { margin-top: 4px; }
 a { color: var(--accent); text-underline-offset: 3px; }
+h3 { font: 600 17px/1.35 var(--display); margin: 16px 0 4px; }
+.table { overflow-x: auto; margin: 12px 0 0; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.45; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-top: 1px solid var(--outline); }
+th { font-weight: 600; color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; border-top: 0; }
+.summary li { margin-top: 6px; }
 </style>
 </head>
 <body>
 <main>
 <p class="brand">Rovanta</p>
-<h1>Rovanta privacy policy</h1>
-<p class="muted">Last updated 3 December 2026</p>
+<h1>Privacy Policy</h1>
+<p class="muted">Effective date: 3 December 2026</p>
 
 <section>
-<h2>What stays on your phone</h2>
-<p>Rides, routes, GPS tracks, your garage, documents and settings are stored only on your phone. Rovanta doesn't upload them. Backups go wherever you choose to save them.</p>
+<h2>1. Who we are</h2>
+<p>This Privacy Policy explains how personal data is handled in connection with Rovanta, a ride app for motorcyclists for Android (the “App”). The App is developed and operated by Biplav Subedi, an individual developer (“we”, “us” or “our”), who is the controller of the personal data described in this Policy.</p>
+<p>By installing or using the App you acknowledge that you have read this Policy. If you do not agree with it, please do not use the App.</p>
 </section>
+
 <section>
-<h2>Your account (optional)</h2>
-<p>You can use Rovanta without an account. If you sign in with Google or with email and password, Rovanta uses Supabase to keep:</p>
-<ul>
-<li>your name and email address</li>
-<li>an account ID and the date the account was created</li>
-<li>for email accounts, your password, stored as a hash by Supabase Auth and never readable by us</li>
+<h2>2. Summary</h2>
+<ul class="summary">
+<li>Your rides, routes, GPS tracks, garage records, documents and settings are stored only on your device. We do not receive them.</li>
+<li>An account is optional. If you create one, we store only your name, email address, a user identifier and basic security records.</li>
+<li>Some features send limited data, such as coordinates or search text, to third-party services so that the feature can work. These services do not receive your account details.</li>
+<li>We do not sell personal data, show advertising, or use analytics or tracking tools.</li>
+<li>You can delete your account at any time from within the App.</li>
 </ul>
-<p>This is stored by Supabase (region ap-south-1, Mumbai). Only you can read your own profile. If you sign in with Google, Google confirms who you are and Rovanta receives only your name and email.</p>
 </section>
+
 <section>
-<h2>Services Rovanta talks to</h2>
-<p>To work, the app sends locations or search text to these services when you use them: OpenFreeMap (map tiles), Valhalla on the FOSSGIS server (routing and speed limits), Photon by Komoot (place search), and Open-Meteo (weather). They don't receive your account details.</p>
+<h2>3. Data stored only on your device</h2>
+<p>The App stores the following data locally on your device, in the App’s private storage:</p>
+<ul>
+<li>recorded rides, including GPS tracks, speed, distance, elevation, lean angle and acceleration derived from your device’s sensors;</li>
+<li>saved routes, recent places and offline map regions;</li>
+<li>garage records, such as bikes, services, fuel fill-ups, expenses and copies of documents you add;</li>
+<li>settings, and the Bluetooth address and name of the headset you choose to link.</li>
+</ul>
+<p>We have no access to this data. Android’s automatic cloud backup is disabled for the App. Backups are created only when you export them yourself, and are saved to a location you choose; that location’s own terms then apply. Local data is removed when you delete it in the App or uninstall the App.</p>
 </section>
+
 <section>
-<h2>Delete your account</h2>
-<p>In the app, open Settings › Account › Delete account. This removes your name, email and account from Supabase straight away. Rides and the garage on your phone are not affected.</p>
-<p>Can’t open the app? Email <a href="mailto:biplav00@gmail.com">biplav00@gmail.com</a> from the address on your account and ask for deletion. It’s done within 30 days.</p>
+<h2>4. Account data</h2>
+<p>You may use every feature of the App without an account. If you choose to sign in with Google or with an email address and password, we process:</p>
+<ul>
+<li><b>Identity data:</b> your name, email address, a unique user identifier, the sign-in method used and the date the account was created;</li>
+<li><b>Credentials:</b> for email accounts, your password, which is stored only as a one-way cryptographic hash and is never readable by us;</li>
+<li><b>Verification data:</b> single-use 6-digit codes sent to your email address to confirm it or to reset your password, valid for one hour;</li>
+<li><b>Security records:</b> sign-in events kept by our authentication provider, which may include IP address, device and browser information and timestamps, used to protect accounts and prevent abuse.</li>
+</ul>
+<p>When you sign in with Google, Google verifies your identity and shares your name and email address with us. We do not receive your Google password or access to other Google data.</p>
 </section>
+
 <section>
-<h2>Contact</h2>
-<p>Questions about privacy: <a href="mailto:biplav00@gmail.com">biplav00@gmail.com</a></p>
+<h2>5. Third-party services used by the App</h2>
+<p>To provide certain features, the App communicates directly with the services below. As with any internet request, each service receives your device’s IP address and basic technical information. Each service processes data under its own privacy policy. None of them receives your account details.</p>
+<div class="table">
+<table>
+<thead><tr><th>Service</th><th>Used for</th><th>Data sent</th></tr></thead>
+<tbody>
+<tr><td>Supabase</td><td>Account sign-in and storage</td><td>Account data described in section 4</td></tr>
+<tr><td>Resend</td><td>Sending verification and password-reset emails</td><td>Email address and the email content</td></tr>
+<tr><td>Google (Google Play services)</td><td>Sign-in with Google; determining device location</td><td>Sign-in request; location data as provided by Android’s location services</td></tr>
+<tr><td>OpenFreeMap</td><td>Map tiles</td><td>The map area being displayed</td></tr>
+<tr><td>Valhalla (FOSSGIS e.V.)</td><td>Route planning and speed limits</td><td>Start, destination and route coordinates; current position during navigation</td></tr>
+<tr><td>Photon (Komoot)</td><td>Place search and nearby stops</td><td>Search text and the approximate map area</td></tr>
+<tr><td>Overpass API (overpass-api.de, VK maps.mail.ru, private.coffee)</td><td>Fuel stations and stops nearby</td><td>Coordinates of the area being searched</td></tr>
+<tr><td>Open-Meteo</td><td>Weather along your ride</td><td>Coordinates of the locations being checked</td></tr>
+<tr><td>geoBoundaries</td><td>List of regions for offline maps</td><td>The country being browsed</td></tr>
+<tr><td>GitHub</td><td>App updates and optional voice downloads</td><td>The file being requested</td></tr>
+</tbody>
+</table>
+</div>
 </section>
+
 <section>
-<h2>Changes</h2>
-<p>If this policy changes, the date at the top changes too.</p>
+<h2>6. Device permissions</h2>
+<p>The App asks for permissions only when a feature needs them, and you may refuse or revoke them at any time in Android’s settings.</p>
+<ul>
+<li><b>Location</b>, including while the screen is off: to record your route, speed and distance while a ride is in progress, and for navigation, speed-limit and weather alerts.</li>
+<li><b>Nearby devices (Bluetooth)</b>: to detect your headset, read its battery level and start rides automatically.</li>
+<li><b>Notifications</b>: to show ride controls and alerts.</li>
+<li><b>Install apps</b>: to install App updates that you choose to download.</li>
+</ul>
+</section>
+
+<section>
+<h2>7. Purposes and legal bases</h2>
+<p>Where data protection laws such as the EU or UK General Data Protection Regulation apply, we rely on the following legal bases:</p>
+<ul>
+<li><b>Performance of a contract:</b> to create and operate your account and to provide the features you request;</li>
+<li><b>Consent:</b> for access to location and other device permissions, which you can withdraw at any time;</li>
+<li><b>Legitimate interests:</b> to keep accounts secure, prevent abuse and fix problems with the service.</li>
+</ul>
+</section>
+
+<section>
+<h2>8. Retention</h2>
+<p>Account data is kept for as long as your account exists and is deleted when you delete your account. Security records held by our authentication provider are kept for a limited period in line with that provider’s retention practices. Data stored on your device remains under your control until you delete it or uninstall the App.</p>
+</section>
+
+<section>
+<h2>9. Deleting your account</h2>
+<p>You can delete your account at any time in the App under Settings › Account › Delete account. This permanently deletes your account and profile from our systems immediately. Data stored on your device is not affected.</p>
+<p>If you cannot access the App, email <a href="mailto:biplav00@gmail.com">biplav00@gmail.com</a> from the address associated with your account and ask for deletion. We will complete the request within 30 days.</p>
+</section>
+
+<section>
+<h2>10. Your rights</h2>
+<p>Depending on where you live, you may have the right to access your personal data, correct it, delete it, receive a copy of it in a portable format, restrict or object to its processing, and withdraw consent at any time without affecting earlier processing. To exercise any of these rights, contact us using the details in section 15. You also have the right to lodge a complaint with the data protection authority in your country.</p>
+</section>
+
+<section>
+<h2>11. International transfers</h2>
+<p>Account data is stored by Supabase in its Asia Pacific (Mumbai, India) region. Some of the service providers listed in section 5 may process data in other countries, including the United States and member states of the European Union. Where required, these transfers rely on appropriate safeguards, such as standard contractual clauses offered by those providers.</p>
+</section>
+
+<section>
+<h2>12. Security</h2>
+<p>All communication between the App and our services is encrypted in transit. Account data is protected by access rules that allow each user to read only their own profile, and passwords are stored only as hashes. No method of transmission or storage is completely secure, however, and we cannot guarantee absolute security.</p>
+</section>
+
+<section>
+<h2>13. Children</h2>
+<p>The App is not directed at children under 16, and we do not knowingly collect personal data from them. If you believe a child has created an account, please contact us and we will delete it.</p>
+</section>
+
+<section>
+<h2>14. Changes to this Policy</h2>
+<p>We may update this Policy from time to time. The effective date at the top of this page shows when it was last changed. Where changes are significant, we will give notice in the App.</p>
+</section>
+
+<section>
+<h2>15. Contact</h2>
+<p>For questions about this Policy or about your personal data, contact Biplav Subedi at <a href="mailto:biplav00@gmail.com">biplav00@gmail.com</a>.</p>
 </section>
 </main>
 </body>
