@@ -5,25 +5,46 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rovanta Privacy Policy</title>
 <style>
-:root { --bg: #ffffff; --fg: #1b1d21; --muted: #5b616b; --accent: #2f6fde; color-scheme: light dark; }
-@media (prefers-color-scheme: dark) { :root { --bg: #121417; --fg: #eceef1; --muted: #a3a9b3; --accent: #7fa8f5; } }
-body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-main { max-width: 680px; margin: 0 auto; padding: 32px max(16px, env(safe-area-inset-left, 0px)) 48px max(16px, env(safe-area-inset-right, 0px)); }
-h1 { font-size: 28px; line-height: 1.2; margin: 0 0 4px; }
-h2 { font-size: 19px; margin: 32px 0 8px; }
-p, li { color: var(--fg); }
-.muted { color: var(--muted); }
-a { color: var(--accent); }
+@font-face { font-family: "Sora"; src: url("fonts/sora.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("fonts/inter.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+:root {
+  color-scheme: light dark;
+  --bg: #f6f4f0; --surface: #fffdf9; --outline: #dcd6cb;
+  --text: #141210; --muted: #4b463e; --accent: #5e4416; --brand: #c9a96a;
+  --display: "Sora", "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0b0a09; --surface: #171512; --outline: #332f29; --text: #f5f1ea; --muted: #b9b1a4; --accent: #e2c995; --brand: #d8bd85; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 16px/1.6 var(--body); -webkit-font-smoothing: antialiased; }
+main { max-width: 720px; margin: 0 auto; padding: 32px max(16px, env(safe-area-inset-left, 0px)) 48px max(16px, env(safe-area-inset-right, 0px)); }
+.brand { display: flex; align-items: center; gap: 10px; margin: 0 0 24px; font: 600 17px/1 var(--display); letter-spacing: -0.015em; }
+.brand::before { content: ""; width: 10px; height: 10px; border-radius: 999px; background: var(--brand); }
+h1 { font: 600 30px/1.2 var(--display); letter-spacing: -0.015em; margin: 0 0 4px; }
+.muted { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
+section { background: var(--surface); border: 1px solid var(--outline); border-radius: 22px; padding: 20px 24px; margin: 0 0 12px; }
+h2 { font: 600 20px/1.3 var(--display); letter-spacing: -0.015em; margin: 0 0 8px; }
+section p, section ul { margin: 8px 0 0; }
+section > :first-child { margin-top: 0; }
+p, li { color: var(--text); }
+ul { padding-left: 20px; }
+li + li { margin-top: 4px; }
+a { color: var(--accent); text-underline-offset: 3px; }
 </style>
 </head>
 <body>
 <main>
+<p class="brand">Rovanta</p>
 <h1>Rovanta privacy policy</h1>
 <p class="muted">Last updated 3 December 2026</p>
 
+<section>
 <h2>What stays on your phone</h2>
 <p>Rides, routes, GPS tracks, your garage, documents and settings are stored only on your phone. Rovanta doesn't upload them. Backups go wherever you choose to save them.</p>
-
+</section>
+<section>
 <h2>Your account (optional)</h2>
 <p>You can use Rovanta without an account. If you sign in with Google or with email and password, Rovanta uses Supabase to keep:</p>
 <ul>
@@ -32,19 +53,24 @@ a { color: var(--accent); }
 <li>for email accounts, your password, stored as a hash by Supabase Auth and never readable by us</li>
 </ul>
 <p>This is stored by Supabase (region ap-south-1, Mumbai). Only you can read your own profile. If you sign in with Google, Google confirms who you are and Rovanta receives only your name and email.</p>
-
+</section>
+<section>
 <h2>Services Rovanta talks to</h2>
 <p>To work, the app sends locations or search text to these services when you use them: OpenFreeMap (map tiles), Valhalla on the FOSSGIS server (routing and speed limits), Photon by Komoot (place search), and Open-Meteo (weather). They don't receive your account details.</p>
-
+</section>
+<section>
 <h2>Delete your account</h2>
 <p>In the app, open Settings › Account › Delete account. This removes your name, email and account from Supabase straight away. Rides and the garage on your phone are not affected.</p>
 <p>Can’t open the app? Email <a href="mailto:biplav00@gmail.com">biplav00@gmail.com</a> from the address on your account and ask for deletion. It’s done within 30 days.</p>
-
+</section>
+<section>
 <h2>Contact</h2>
 <p>Questions about privacy: <a href="mailto:biplav00@gmail.com">biplav00@gmail.com</a></p>
-
+</section>
+<section>
 <h2>Changes</h2>
 <p>If this policy changes, the date at the top changes too.</p>
+</section>
 </main>
 </body>
 </html>
